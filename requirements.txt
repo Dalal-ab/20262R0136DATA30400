@@ -1,0 +1,8 @@
+bm25s
+PyStemmer
+sentence-transformers[train]
+datasets
+pandas
+numpy
+torch
+jupyter
