@@ -1,0 +1,6 @@
+Method,Val Recall@10
+BM25,0.386
+"Dense (E5, zero-shot)",0.4965
+Fine-tuned E5 (LTR loss + hard negatives),0.524
+"Hybrid RRF (fine-tuned + BM25, w=0.75)",0.616
+Hybrid + drop train products,0.7015
